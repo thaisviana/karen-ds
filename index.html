@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Despedida da Karen | Sorteio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&family=Great+Vibes&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="card">
+        <p class="badge">Despedida de Solteira</p>
+        <h1><span class="handwrite">Karen</span></h1>
+        <p class="subtitle">
+          Clique em <strong>SORTEAR</strong> para revelar uma imagem surpresa da brincadeira.
+        </p>
+
+        <button id="draw-button" class="draw-button" type="button">SORTEAR</button>
+
+        <div class="result" id="result-area" aria-live="polite">
+          <p id="status" class="status">Aguardando o primeiro sorteio...</p>
+          <div id="dice-face" class="dice-face hidden" aria-hidden="true">⚀</div>
+          <img
+            id="drawn-image"
+            class="drawn-image hidden"
+            alt="Imagem sorteada"
+          />
+          <p id="image-name" class="image-name hidden"></p>
+        </div>
+
+        <p class="hint">
+          Coloque suas imagens em <code>images/</code> e liste os nomes no arquivo
+          <code>images/manifest.json</code>.
+        </p>
+      </section>
+    </main>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
